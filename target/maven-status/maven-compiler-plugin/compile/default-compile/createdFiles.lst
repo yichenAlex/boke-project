@@ -1,0 +1,5 @@
+com\blog\dao\UserDAO.class
+com\blog\entity\User.class
+com\blog\util\DBUtil.class
+com\blog\servlet\UserServlet.class
+com\blog\biz\UserService.class
